@@ -89,5 +89,8 @@ Mochten ze nieuwe content modellen of componenten/secties willen is hier wel tec
 ### Conclusie 
 Contentful is geschikt voor bedrijven waar zowel developers werken als voor bedrijven die geen development team hebben. Als het bedrijf geen development team heeft is het belangrijk dat de achterkant in contentful duidelijk en goed ingericht is.
 
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/73925d4c-533d-4825-b300-da0d01472d09">
+
+
 
 
